@@ -18,10 +18,10 @@
 <img src="https://github.com/tubededentifrice/streamdeck-crypto/raw/master/screenshot2.png" width="354" />
 
 ## Installation
-In the Release folder, you can find the file `com.courcelle.cryptoticker.streamDeckPlugin`. If you double-click this file on your machine, Stream Deck will install the plugin.
+In the Release folder, you can find the file `com.trossr32.cryptoticker.streamDeckPlugin`. If you double-click this file on your machine, Stream Deck will install the plugin.
 
 ## Source code
 The Sources folder contains the source code of the plugin.
-- Change the version of the plugin in `Sources\com.courcelle.cryptoticker.sdPlugin\manifest.json`;
+- Change the version of the plugin in `Sources\com.trossr32.cryptoticker.sdPlugin\manifest.json`;
 - Ideally redownload the distribution tool from [https://docs.elgato.com/sdk/plugins/packaging](https://docs.elgato.com/sdk/plugins/packaging) (don't trust random Github repos!)
-- Build the package for distribution by running `DistributionToolWindows/DistributionTool.exe -b -i src/com.courcelle.cryptoticker.sdPlugin -o Release` at the root of the project.
+- Build the package for distribution by running `DistributionToolWindows/DistributionTool.exe -b -i src/com.trossr32.cryptoticker.sdPlugin -o Release` at the root of the project.

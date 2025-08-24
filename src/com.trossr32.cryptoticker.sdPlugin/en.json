@@ -1,8 +1,8 @@
 {
-  "Name": "Crypto ticker PRO",
+  "Name": "Crypto ticker Pi",
   "Description": "This lets you display the price of a crypto currency (all Bitfinex pairs are supported). Supports a very wide range of customizations.",
-  "com.courcelle.cryptoticker.ticker": {
-    "Name": "Crypto ticker PRO",
+  "com.trossr32.cryptoticker.ticker": {
+    "Name": "Crypto ticker Pi",
     "Tooltip": "This lets you display the price of a crypto currency (all Bitfinex pairs are supported). Supports a very wide range of customizations."
   }
 }
